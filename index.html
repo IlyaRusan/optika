@@ -1,0 +1,1273 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Городская оптика — сеть семейных оптик в Оренбургской области</title>
+  <meta name="description" content="Сеть салонов «Городская оптика» в Орске, Новотроицке, Гае и Ясном. Бесплатная проверка зрения, изготовление очков от 30 минут, детские лечебные линзы, прогрессивные, офисные, водительские очки. Отправка СДЭК по рецепту." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --green-dark: #1E7A38;
+      --green-main: #289846;
+      --green-light: #EAF7EE;
+      --green-soft: #D3EEDB;
+      --orange: #F39200;
+      --orange-hover: #DC8400;
+      --yellow: #FBC02D;
+      --yellow-soft: #FFF8E1;
+      --bg: #FAFBF8;
+      --surface: #FFFFFF;
+      --text: #1F2D24;
+      --text-muted: #5A6B60;
+      --border: #E1EAE3;
+      --radius-lg: 24px;
+      --radius-md: 16px;
+      --radius-sm: 12px;
+      --shadow: 0 10px 30px rgba(30, 122, 56, 0.08);
+      --shadow-hover: 0 16px 38px rgba(30, 122, 56, 0.14);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Nunito', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      overflow-x: hidden;
+    }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 76px;
+      gap: 16px;
+    }
+
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      background: var(--green-main);
+      padding: 8px 16px;
+      border-radius: 14px;
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(40, 152, 70, 0.25);
+      flex-shrink: 0;
+    }
+
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.05;
+    }
+
+    .logo-text span:first-child {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      opacity: 0.95;
+    }
+
+    .logo-text span:last-child {
+      font-size: 20px;
+      font-weight: 900;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 700;
+      font-size: 15px;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--green-main);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 24px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 15px;
+      line-height: 1.2;
+      white-space: nowrap;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.2s, background-color 0.2s, box-shadow 0.2s;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background: var(--orange);
+      color: #fff;
+      box-shadow: 0 6px 18px rgba(243, 146, 0, 0.3);
+    }
+
+    .btn-primary:hover {
+      background: var(--orange-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-green {
+      background: var(--green-main);
+      color: #fff;
+      box-shadow: 0 6px 18px rgba(40, 152, 70, 0.25);
+    }
+
+    .btn-green:hover {
+      background: var(--green-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      background: #fff;
+      color: var(--green-dark);
+      border: 2px solid var(--green-soft);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--green-main);
+      background: var(--green-light);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 48px 0 64px;
+      position: relative;
+    }
+
+    .hero-card {
+      background: linear-gradient(135deg, var(--green-dark) 0%, var(--green-main) 65%, #34AE55 100%);
+      border-radius: 32px;
+      padding: 52px 48px;
+      color: #fff;
+      position: relative;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1.25fr 0.85fr;
+      gap: 36px;
+      align-items: center;
+      box-shadow: 0 20px 50px rgba(30, 122, 56, 0.22);
+    }
+
+    .hero-bubbles {
+      position: absolute;
+      right: -40px;
+      top: -40px;
+      width: 340px;
+      height: 340px;
+      pointer-events: none;
+      opacity: 0.9;
+      z-index: 1;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      min-width: 0;
+    }
+
+    .badge-family {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(6px);
+      padding: 7px 16px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 800;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-size: clamp(30px, 4vw, 46px);
+      font-weight: 900;
+      line-height: 1.15;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 span {
+      color: var(--yellow);
+    }
+
+    .hero p {
+      font-size: 18px;
+      opacity: 0.95;
+      margin-bottom: 28px;
+      max-width: 580px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+
+    .hero-cities {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .city-pill {
+      background: rgba(255, 255, 255, 0.18);
+      padding: 5px 13px;
+      border-radius: 999px;
+    }
+
+    .hero-highlights {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      position: relative;
+      z-index: 2;
+      min-width: 0;
+    }
+
+    .highlight-box {
+      background: rgba(255, 255, 255, 0.96);
+      color: var(--text);
+      padding: 18px 20px;
+      border-radius: 20px;
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+    }
+
+    .highlight-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      background: var(--yellow-soft);
+      color: var(--orange);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      flex-shrink: 0;
+      font-weight: 900;
+    }
+
+    .highlight-box h3 {
+      font-size: 16px;
+      font-weight: 800;
+      margin-bottom: 3px;
+      color: var(--green-dark);
+    }
+
+    .highlight-box p {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin: 0;
+    }
+
+    /* Sections */
+    section {
+      padding: 56px 0;
+    }
+
+    .section-head {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 40px;
+    }
+
+    .section-tag {
+      display: inline-block;
+      background: var(--green-light);
+      color: var(--green-dark);
+      font-weight: 800;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(26px, 3.2vw, 36px);
+      font-weight: 900;
+      color: var(--text);
+      margin-bottom: 10px;
+    }
+
+    .section-head p {
+      color: var(--text-muted);
+      font-size: 16px;
+    }
+
+    /* Services Grid */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
+      gap: 20px;
+    }
+
+    .service-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+      box-shadow: var(--shadow);
+      transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-hover);
+      border-color: var(--green-soft);
+    }
+
+    .service-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 16px;
+      background: var(--green-light);
+      color: var(--green-dark);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 26px;
+      margin-bottom: 16px;
+    }
+
+    .service-card.accent .service-icon {
+      background: var(--yellow-soft);
+      color: var(--orange);
+    }
+
+    .service-badge {
+      align-self: flex-start;
+      background: var(--orange);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .service-card h3 {
+      font-size: 19px;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .service-card p {
+      font-size: 14.5px;
+      color: var(--text-muted);
+    }
+
+    /* Kids Spotlight */
+    .kids-banner {
+      background: linear-gradient(120deg, #FFF9E6 0%, #EAF7EE 100%);
+      border: 2px solid var(--green-soft);
+      border-radius: 30px;
+      padding: 42px;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .kids-banner > div {
+      min-width: 0;
+    }
+
+    .kids-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--orange);
+      color: #fff;
+      font-weight: 800;
+      font-size: 13px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .kids-banner h2 {
+      font-size: clamp(24px, 3vw, 32px);
+      font-weight: 900;
+      color: var(--green-dark);
+      margin-bottom: 12px;
+      line-height: 1.2;
+    }
+
+    .kids-banner p {
+      font-size: 16px;
+      color: var(--text);
+      margin-bottom: 16px;
+    }
+
+    .kids-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+
+    .kids-list li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 15px;
+    }
+
+    .kids-list li::before {
+      content: "✓";
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--green-main);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 900;
+      flex-shrink: 0;
+    }
+
+    .cdek-card {
+      background: #fff;
+      border-radius: 22px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      min-width: 0;
+    }
+
+    .cdek-pill {
+      display: inline-block;
+      background: var(--green-light);
+      color: var(--green-dark);
+      font-weight: 900;
+      font-size: 13px;
+      padding: 5px 12px;
+      border-radius: 8px;
+      margin-bottom: 12px;
+    }
+
+    .cdek-card h3 {
+      font-size: 20px;
+      font-weight: 900;
+      margin-bottom: 10px;
+    }
+
+    .cdek-card p {
+      font-size: 14.5px;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+    }
+
+    /* Branches */
+    .city-filters {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 32px;
+    }
+
+    .filter-btn {
+      padding: 10px 20px;
+      border-radius: 999px;
+      border: 2px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      font-family: inherit;
+      font-weight: 800;
+      font-size: 14.5px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--green-main);
+      color: var(--green-dark);
+    }
+
+    .filter-btn.active {
+      background: var(--green-main);
+      border-color: var(--green-main);
+      color: #fff;
+      box-shadow: 0 6px 16px rgba(40, 152, 70, 0.25);
+    }
+
+    .branches-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 20px;
+    }
+
+    .branch-card {
+      background: var(--surface);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+      transition: transform 0.2s, box-shadow 0.2s;
+      min-width: 0;
+    }
+
+    .branch-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .branch-card.hidden {
+      display: none;
+    }
+
+    .branch-city {
+      display: inline-block;
+      background: var(--green-light);
+      color: var(--green-dark);
+      font-weight: 800;
+      font-size: 13px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .branch-address {
+      font-size: 19px;
+      font-weight: 900;
+      margin-bottom: 12px;
+      color: var(--text);
+    }
+
+    .branch-schedule {
+      background: var(--bg);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      font-size: 14px;
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .branch-schedule span {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .branch-schedule strong {
+      font-weight: 800;
+    }
+
+    .branch-break {
+      color: var(--orange);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .branch-footer {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .branch-phone {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--green-main);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 16px;
+      padding: 12px 16px;
+      border-radius: 14px;
+      transition: background 0.2s;
+    }
+
+    .branch-phone:hover {
+      background: var(--green-dark);
+    }
+
+    .phone-icon {
+      width: 18px;
+      height: 18px;
+      fill: #FFFFFF;
+      flex-shrink: 0;
+    }
+
+    .branch-map {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: #FFF8E7;
+      color: #1F2D24;
+      border: 1.5px solid #F5DFAC;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 14.5px;
+      padding: 11px 14px;
+      border-radius: 14px;
+      transition: background 0.2s, border-color 0.2s, color 0.2s;
+    }
+
+    .branch-map:hover {
+      background: var(--orange);
+      border-color: var(--orange);
+      color: #fff;
+    }
+
+    .map-pin-icon {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+    }
+
+    /* Social / Contact */
+    .social-box {
+      background: var(--green-dark);
+      color: #fff;
+      border-radius: 30px;
+      padding: 42px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .social-box h2 {
+      font-size: clamp(22px, 3vw, 30px);
+      font-weight: 900;
+      margin-bottom: 8px;
+    }
+
+    .social-box p {
+      opacity: 0.9;
+      max-width: 560px;
+      font-size: 16px;
+    }
+
+    .social-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn-vk {
+      background: #fff;
+      color: var(--green-dark);
+      font-weight: 900;
+    }
+
+    .btn-vk:hover {
+      background: var(--yellow);
+      color: var(--text);
+    }
+
+    /* Footer */
+    footer {
+      background: #16231B;
+      color: rgba(255, 255, 255, 0.8);
+      padding: 36px 0;
+      font-size: 14px;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .footer-vk {
+      color: var(--yellow);
+      text-decoration: none;
+      font-weight: 800;
+    }
+
+    .footer-vk:hover {
+      text-decoration: underline;
+    }
+
+    .footer-note {
+      font-size: 12.5px;
+      opacity: 0.65;
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero-card,
+      .kids-banner {
+        grid-template-columns: 1fr;
+        padding: 32px 24px;
+      }
+
+      nav {
+        display: none;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .container {
+        padding: 0 14px;
+      }
+      .header-inner {
+        height: 70px;
+        gap: 8px;
+      }
+      .logo {
+        padding: 7px 12px;
+        gap: 9px;
+      }
+      .logo svg {
+        width: 34px;
+        height: 20px;
+      }
+      .logo-text span:first-child {
+        font-size: 10px;
+      }
+      .logo-text span:last-child {
+        font-size: 18px;
+      }
+      .header-btn {
+        padding: 11px 14px;
+        font-size: 13.5px;
+        flex-shrink: 0;
+      }
+      .hero-card,
+      .kids-banner {
+        padding: 26px 20px;
+        border-radius: 26px;
+      }
+      .kids-banner .btn {
+        width: 100%;
+        white-space: normal;
+        text-align: center;
+        padding: 13px 18px;
+      }
+      .cdek-card {
+        padding: 22px 18px;
+      }
+      .branches-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero-actions .btn {
+        width: 100%;
+      }
+      .social-box {
+        padding: 28px 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Шапка -->
+  <header>
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="Городская оптика">
+        <svg width="38" height="22" viewBox="0 0 64 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="15" cy="19" r="11" stroke="white" stroke-width="4.5"/>
+          <circle cx="49" cy="19" r="11" stroke="white" stroke-width="4.5"/>
+          <path d="M26 18C28.5 15.5 35.5 15.5 38 18" stroke="white" stroke-width="4.5" stroke-linecap="round"/>
+          <circle cx="56" cy="7" r="4" fill="#FBC02D"/>
+          <circle cx="46" cy="5" r="2.5" fill="#F39200"/>
+        </svg>
+        <div class="logo-text">
+          <span>Городская</span>
+          <span>Оптика</span>
+        </div>
+      </a>
+
+      <nav>
+        <a href="#services">Услуги</a>
+        <a href="#kids">Детское зрение и СДЭК</a>
+        <a href="#branches">Адреса салонов</a>
+        <a href="#contacts">Мы ВКонтакте</a>
+      </nav>
+
+      <a href="#branches" class="btn btn-primary header-btn">Выбрать салон</a>
+    </div>
+  </header>
+
+  <!-- Первый экран -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-card">
+        <!-- Декоративные фирменные круги -->
+        <svg class="hero-bubbles" viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="230" cy="70" r="55" fill="#F39200" fill-opacity="0.35"/>
+          <circle cx="165" cy="45" r="28" fill="#FBC02D" fill-opacity="0.45"/>
+          <circle cx="255" cy="155" r="32" fill="#FBC02D" fill-opacity="0.35"/>
+          <circle cx="195" cy="120" r="16" fill="#FFFFFF" fill-opacity="0.2"/>
+        </svg>
+
+        <div class="hero-content">
+          <div class="badge-family">Сеть семейных оптик Оренбургской области</div>
+          <h1>Бесплатная проверка зрения и <span>очки от 30 минут</span></h1>
+          <p>Проверим зрение бесплатно и подберём очки любой сложности: от детских лечебных линз для остановки падения зрения до прогрессивных, офисных и водительских очков. Отправляем готовые заказы СДЭКом по рецепту.</p>
+          
+          <div class="hero-actions">
+            <a href="#branches" class="btn btn-primary">Адреса и телефоны (7 салонов)</a>
+            <a href="#services" class="btn btn-outline">Посмотреть услуги</a>
+          </div>
+
+          <div class="hero-cities">
+            <span>Работаем для вас:</span>
+            <span class="city-pill">Орск</span>
+            <span class="city-pill">Новотроицк</span>
+            <span class="city-pill">Гай</span>
+            <span class="city-pill">Ясный</span>
+          </div>
+        </div>
+
+        <div class="hero-highlights">
+          <div class="highlight-box">
+            <div class="highlight-icon">👁️</div>
+            <div>
+              <h3>Проверка зрения — бесплатно</h3>
+              <p>Аккуратная диагностика и точный подбор диоптрий в каждом салоне.</p>
+            </div>
+          </div>
+
+          <div class="highlight-box">
+            <div class="highlight-icon">⚡</div>
+            <div>
+              <h3>Срочно от 30 минут</h3>
+              <p>Собственная мастерская: изготовим ваши очки в день обращения.</p>
+            </div>
+          </div>
+
+          <div class="highlight-box">
+            <div class="highlight-icon">🧒</div>
+            <div>
+              <h3>Детские лечебные линзы</h3>
+              <p>Современные решения для детей, у которых начало падать зрение.</p>
+            </div>
+          </div>
+
+          <div class="highlight-box">
+            <div class="highlight-icon">📦</div>
+            <div>
+              <h3>Доставка СДЭК по рецепту</h3>
+              <p>Изготовим очки по вашему рецепту и аккуратно отправим в любой город.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Услуги -->
+  <section id="services">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Что мы делаем</span>
+        <h2>Очки и линзы для жизни, работы и отдыха</h2>
+        <p>Помогаем подобрать комфортную оптику для взрослых и детей с учётом рецепта и ваших привычек.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card accent">
+          <div class="service-badge">Бесплатно</div>
+          <div class="service-icon">🩺</div>
+          <h3>Бесплатная проверка зрения</h3>
+          <p>Проверим остроту зрения и подберём комфортную коррекцию для взрослых и детей перед заказом очков или линз.</p>
+        </div>
+
+        <div class="service-card accent">
+          <div class="service-badge">Хит сервиса</div>
+          <div class="service-icon">⏱️</div>
+          <h3>Изготовление очков от 30 минут</h3>
+          <p>Не нужно ждать неделями. При наличии линз мастер соберёт ваш заказ от получаса.</p>
+        </div>
+
+        <div class="service-card accent">
+          <div class="service-badge">Актуально для детей</div>
+          <div class="service-icon">👓</div>
+          <h3>Детские лечебные линзы</h3>
+          <p>Специальные линзы для контроля близорукости у детей и подростков, у которых падает зрение.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">🎯</div>
+          <h3>Офисные, прогрессивные и бифокальные</h3>
+          <p>Изготовление сложных очков для чёткого зрения на любом расстоянии — для работы с документами, компьютером и для дали.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">🚗</div>
+          <h3>Поляризационные очки</h3>
+          <p>Для водителей и любителей рыбалки: убирают слепящие блики от мокрого асфальта, фар и воды, повышают контрастность.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">💻</div>
+          <h3>Антикомпьютерные очки</h3>
+          <p>Защищают глаза от синего спектра экранов смартфонов и мониторов, снимают усталость и напряжение к вечеру.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">👁️</div>
+          <h3>Контактные линзы</h3>
+          <p>Однодневные и плановой замены, прозрачные и цветные, а также растворы и капли для комфортного ношения.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">☀️</div>
+          <h3>Солнцезащитные очки</h3>
+          <p>Надёжная защита от ультрафиолета для всей семьи. Можем изготовить солнцезащитные очки с вашими диоптриями.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">🚚</div>
+          <h3>Заказ по рецепту со СДЭК</h3>
+          <p>Пришлите ваш рецепт — мы подберём оправу и линзы, изготовим очки и отправим заказ СДЭКом.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Детские лечебные линзы + СДЭК -->
+  <section id="kids">
+    <div class="container">
+      <div class="kids-banner">
+        <div>
+          <div class="kids-tag">Важно для родителей</div>
+          <h2>Детские лечебные линзы: когда у ребёнка падает зрение</h2>
+          <p>Школьные нагрузки, телефоны и планшеты часто приводят к быстрому ухудшению зрения у детей. Обычные очки просто помогают видеть чётче, а <strong>специальные лечебные линзы</strong> работают на торможение прогрессирования близорукости.</p>
+          <ul class="kids-list">
+            <li>Помогают замедлить падение зрения у детей и подростков</li>
+            <li>Комфортны в повседневной носке на уроках и прогулках</li>
+            <li>Лёгкие и безопасные ударопрочные материалы</li>
+          </ul>
+          <a href="#branches" class="btn btn-green">Записаться на бесплатную проверку</a>
+        </div>
+
+        <div class="cdek-card">
+          <div class="cdek-pill">Дистанционный заказ</div>
+          <h3>Изготовим по рецепту и отправим СДЭКом</h3>
+          <p>Если вы находитесь в другом населённом пункте или нет времени заехать за готовым заказом — мы всё сделаем дистанционно.</p>
+          <p><strong>Как это работает:</strong> вы передаёте рецепт, мы согласовываем оправу и линзы, собираем очки в нашей мастерской и отправляем вам доставкой СДЭК.</p>
+          <a href="https://vk.ru/club239724436" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width: 100%;">Написать нам ВКонтакте</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Филиалы -->
+  <section id="branches">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Наши адреса</span>
+        <h2>7 салонов «Городская оптика» рядом с вами</h2>
+        <p>Выберите ваш город, чтобы увидеть адрес, график работы, телефон или открыть маршрут на Яндекс.Картах.</p>
+      </div>
+
+      <div class="city-filters" role="tablist">
+        <button class="filter-btn active" data-city="all">Все города (7)</button>
+        <button class="filter-btn" data-city="Орск">Орск (4)</button>
+        <button class="filter-btn" data-city="Новотроицк">Новотроицк (1)</button>
+        <button class="filter-btn" data-city="Гай">Гай (1)</button>
+        <button class="filter-btn" data-city="Ясный">Ясный (1)</button>
+      </div>
+
+      <div class="branches-grid">
+        <!-- Орск 1 -->
+        <div class="branch-card" data-city="Орск">
+          <div>
+            <span class="branch-city">г. Орск</span>
+            <h3 class="branch-address">пр. Мира, 24</h3>
+            <div class="branch-schedule">
+              <span>Пн – Пт: <strong>10:00 – 19:00</strong></span>
+              <span>Суббота: <strong>10:00 – 17:00</strong></span>
+              <span>Воскресенье: <strong>Выходной</strong></span>
+            </div>
+          </div>
+          <div class="branch-footer">
+            <a href="tel:+73537340058" class="branch-phone">
+              <svg class="phone-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.07 21 3 13.93 3 5a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/></svg>
+              +7 (3537) 34-00-58
+            </a>
+            <a href="https://yandex.com/maps/org/gorodskaya_optika/19747930821?si=1prc393rbgzhn4jfdv4pehr8zr" target="_blank" rel="noopener noreferrer" class="branch-map">
+              <svg class="map-pin-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FF4433" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle fill="#FFFFFF" cx="12" cy="9" r="2.6"/></svg>
+              Открыть в Яндекс.Картах
+            </a>
+          </div>
+        </div>
+
+        <!-- Орск 2 -->
+        <div class="branch-card" data-city="Орск">
+          <div>
+            <span class="branch-city">г. Орск</span>
+            <h3 class="branch-address">пр. Ленина, 76</h3>
+            <div class="branch-schedule">
+              <span>Пн – Пт: <strong>10:00 – 19:00</strong></span>
+              <span>Суббота: <strong>10:00 – 17:00</strong></span>
+              <span>Воскресенье: <strong>Выходной</strong></span>
+            </div>
+          </div>
+          <div class="branch-footer">
+            <a href="tel:+73537340223" class="branch-phone">
+              <svg class="phone-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.07 21 3 13.93 3 5a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/></svg>
+              +7 (3537) 34-02-23
+            </a>
+            <a href="https://yandex.com/maps/org/gorodskaya_optika/1105562093?si=1prc393rbgzhn4jfdv4pehr8zr" target="_blank" rel="noopener noreferrer" class="branch-map">
+              <svg class="map-pin-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FF4433" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle fill="#FFFFFF" cx="12" cy="9" r="2.6"/></svg>
+              Открыть в Яндекс.Картах
+            </a>
+          </div>
+        </div>
+
+        <!-- Орск 3 -->
+        <div class="branch-card" data-city="Орск">
+          <div>
+            <span class="branch-city">г. Орск</span>
+            <h3 class="branch-address">пр. Ленина, 92</h3>
+            <div class="branch-schedule">
+              <span>Пн – Пт: <strong>10:00 – 18:00</strong></span>
+              <span>Суббота: <strong>10:00 – 16:00</strong></span>
+              <span>Воскресенье: <strong>Выходной</strong></span>
+            </div>
+          </div>
+          <div class="branch-footer">
+            <a href="tel:+79068314366" class="branch-phone">
+              <svg class="phone-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.07 21 3 13.93 3 5a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/></svg>
+              +7 (906) 831-43-66
+            </a>
+            <a href="https://yandex.com/maps/org/gorodskaya_optika/16010090914?si=1prc393rbgzhn4jfdv4pehr8zr" target="_blank" rel="noopener noreferrer" class="branch-map">
+              <svg class="map-pin-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FF4433" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle fill="#FFFFFF" cx="12" cy="9" r="2.6"/></svg>
+              Открыть в Яндекс.Картах
+            </a>
+          </div>
+        </div>
+
+        <!-- Орск 4 -->
+        <div class="branch-card" data-city="Орск">
+          <div>
+            <span class="branch-city">г. Орск</span>
+            <h3 class="branch-address">ул. Вокзальное шоссе, 13А</h3>
+            <div class="branch-schedule">
+              <span>Пн – Пт: <strong>10:00 – 18:00</strong></span>
+              <span>Суббота: <strong>10:00 – 16:00</strong></span>
+              <span>Воскресенье: <strong>Выходной</strong></span>
+            </div>
+          </div>
+          <div class="branch-footer">
+            <a href="tel:+79058181732" class="branch-phone">
+              <svg class="phone-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.07 21 3 13.93 3 5a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/></svg>
+              +7 (905) 818-17-32
+            </a>
+            <a href="https://yandex.com/maps/org/gorodskaya_optika/1044161708?si=1prc393rbgzhn4jfdv4pehr8zr" target="_blank" rel="noopener noreferrer" class="branch-map">
+              <svg class="map-pin-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FF4433" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle fill="#FFFFFF" cx="12" cy="9" r="2.6"/></svg>
+              Открыть в Яндекс.Картах
+            </a>
+          </div>
+        </div>
+
+        <!-- Новотроицк -->
+        <div class="branch-card" data-city="Новотроицк">
+          <div>
+            <span class="branch-city">г. Новотроицк</span>
+            <h3 class="branch-address">ул. Советская, 69</h3>
+            <div class="branch-schedule">
+              <span>Пн – Пт: <strong>10:00 – 19:00</strong></span>
+              <span>Суббота: <strong>10:00 – 16:00</strong></span>
+              <span>Воскресенье: <strong>Выходной</strong></span>
+            </div>
+          </div>
+          <div class="branch-footer">
+            <a href="tel:+79058169968" class="branch-phone">
+              <svg class="phone-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.07 21 3 13.93 3 5a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/></svg>
+              +7 (905) 816-99-68
+            </a>
+            <a href="https://yandex.com/maps/org/gorodskaya_optika/188092958598?si=1prc393rbgzhn4jfdv4pehr8zr" target="_blank" rel="noopener noreferrer" class="branch-map">
+              <svg class="map-pin-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FF4433" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle fill="#FFFFFF" cx="12" cy="9" r="2.6"/></svg>
+              Открыть в Яндекс.Картах
+            </a>
+          </div>
+        </div>
+
+        <!-- Гай -->
+        <div class="branch-card" data-city="Гай">
+          <div>
+            <span class="branch-city">г. Гай</span>
+            <h3 class="branch-address">ул. Ленина, 29</h3>
+            <div class="branch-schedule">
+              <span>Пн – Пт: <strong>09:00 – 18:00</strong></span>
+              <span>Суббота: <strong>10:00 – 16:00</strong></span>
+              <span>Воскресенье: <strong>Выходной</strong></span>
+            </div>
+          </div>
+          <div class="branch-footer">
+            <a href="tel:+73536240509" class="branch-phone">
+              <svg class="phone-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.07 21 3 13.93 3 5a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/></svg>
+              +7 (35362) 4-05-09
+            </a>
+            <a href="https://yandex.com/maps/org/gorodskaya_optika/1104997896?si=1prc393rbgzhn4jfdv4pehr8zr" target="_blank" rel="noopener noreferrer" class="branch-map">
+              <svg class="map-pin-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FF4433" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle fill="#FFFFFF" cx="12" cy="9" r="2.6"/></svg>
+              Открыть в Яндекс.Картах
+            </a>
+          </div>
+        </div>
+
+        <!-- Ясный -->
+        <div class="branch-card" data-city="Ясный">
+          <div>
+            <span class="branch-city">г. Ясный</span>
+            <h3 class="branch-address">ул. Ленина, 2</h3>
+            <div class="branch-schedule">
+              <span>Пн – Пт: <strong>10:00 – 19:00</strong></span>
+              <span>Суббота: <strong>10:00 – 15:00</strong></span>
+              <span>Воскресенье: <strong>Выходной</strong></span>
+            </div>
+          </div>
+          <div class="branch-footer">
+            <a href="tel:+73536820387" class="branch-phone">
+              <svg class="phone-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.07 21 3 13.93 3 5a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/></svg>
+              +7 (35368) 2-03-87
+            </a>
+            <a href="https://yandex.com/maps/org/gorodskaya_optika/1041213427?si=1prc393rbgzhn4jfdv4pehr8zr" target="_blank" rel="noopener noreferrer" class="branch-map">
+              <svg class="map-pin-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FF4433" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle fill="#FFFFFF" cx="12" cy="9" r="2.6"/></svg>
+              Открыть в Яндекс.Картах
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Блок связи и ВК -->
+  <section id="contacts">
+    <div class="container">
+      <div class="social-box">
+        <div>
+          <h2>Мы ВКонтакте — всегда на связи!</h2>
+          <p>В нашей группе ВК вы можете записаться на бесплатную проверку зрения, прислать рецепт для расчёта стоимости очков или оформить заказ с доставкой СДЭК.</p>
+        </div>
+        <div class="social-actions">
+          <a href="https://vk.ru/club239724436" target="_blank" rel="noopener noreferrer" class="btn btn-vk">
+            Перейти в группу ВК
+          </a>
+          <a href="#branches" class="btn btn-primary">Позвонить в салон</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Подвал -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <strong style="color: #fff; font-size: 18px;">Городская оптика</strong> — сеть семейных салонов оптики (Орск, Новотроицк, Гай, Ясный)
+        </div>
+        <div>
+          <a href="https://vk.ru/club239724436" target="_blank" rel="noopener noreferrer" class="footer-vk">Мы ВКонтакте</a> · © <span id="year"></span> Городская оптика
+        </div>
+      </div>
+      <div class="footer-note">
+        Имеются противопоказания. Необходима консультация специалиста. Информация на сайте носит справочный характер.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Текущий год в подвале
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Фильтрация филиалов по городам
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const branchCards = document.querySelectorAll('.branch-card');
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        const selectedCity = btn.getAttribute('data-city');
+
+        branchCards.forEach(card => {
+          if (selectedCity === 'all' || card.getAttribute('data-city') === selectedCity) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
